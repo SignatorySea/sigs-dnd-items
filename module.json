@@ -1,6 +1,6 @@
 {
   "id": "sigs-dnd-items",
-  "title": "Sigs DnD items",
+  "title": "Sigs DnD Items",
   "esmodules":["scripts/sigs_dnd_items.js"],
   "version": "1.0.3",
   "languages": [
@@ -29,7 +29,21 @@
         "Compendium.sigs-dnd-items.spell-lists.JournalEntry.ptzZhYZfjtAhoLk1.JournalEntryPage.CYZoUjwSa6VwJyf1",
         "Compendium.sigs-dnd-items.spell-lists.JournalEntry.ptzZhYZfjtAhoLk1.JournalEntryPage.87d68ccu1LEiYQDA",
         "Compendium.sigs-dnd-items.spell-lists.JournalEntry.ptzZhYZfjtAhoLk1.JournalEntryPage.GEuaoTvaV7m2Nqtd"
-      ]
+      ],
+      "sourceBooks": {
+        "PHB": "Player's Handbook",
+        "Tasha's Cauldron of Everything": "Tasha's Cauldron of Everything",
+        "Valda's Spire of Secrets": "Valda's Spire of Secrets",
+        "Grim Hollow": "Grim Hollow",
+        "Glory of Giants": "Bigby Presents: Glory of Giants",
+        "Acquisitions Inc.": "Acquisitions Inc.",
+        "Book of Many Things": "Book of Many Things",
+        "Deep Magic": "Deep Magic",
+        "DMG": "Dungeon Master's Guide",
+        "KibblesTasty": "KibblesTasty",
+        "LaserLlama": "LaserLlama",
+        "Sig's Custom": "Sig's Custom"
+      }
     }
   },
   "packs": [
