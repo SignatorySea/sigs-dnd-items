@@ -8,9 +8,6 @@ Hooks.once("init", () => {
   const moduleID = 'sigs-dnd-items';
   
   registerSettings();
-
-  valdasCustomization();
-
   customize5e();
 
   // Game Settings Registered to be able to toggle parts of this module
@@ -23,6 +20,9 @@ Hooks.once("init", () => {
     activityIcons();
   }
 
+  if (game.settings.get(moduleID, 'valdas') === true) {
+    valdasCustomization();
+  }
 
 });
 

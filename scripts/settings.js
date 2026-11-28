@@ -20,5 +20,14 @@ game.settings.register(moduleID, "customIcons", {
     requiresReload: true
 });
 
+game.settings.register(moduleID, 'valdas', {
+  name: 'Valdas Settings',
+  hint: 'Turn off world customizations for Valdas Spire of Secrets',
+  scope: 'world',
+  config: true,
+  type: new foundry.data.fields.BooleanField({initial: true}),
+  requiresReload: true
+});
+
 
 }
