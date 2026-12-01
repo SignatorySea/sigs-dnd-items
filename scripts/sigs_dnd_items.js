@@ -27,27 +27,14 @@ Hooks.once("init", () => {
 });
 
 
-/*
-Hooks.once("init", () => {
-  game.settings.register("myModuleName", "mySettingName", {
-    name: "My Custom Setting",
-    hint: "A description of what this setting does.",
-    scope: "world",   // "world" (syncs to DB) or "client" (local storage)
-    config: true,     // true to show in the Configure Settings menu
-    type: Number,     // Primitive class (Number, String, Boolean, Object)
-    default: 42,      // Default value
-    range: {          // Optional: for slider inputs if type is Number
-      min: 0,
-      max: 100,
-      step: 1
-    },
-    onChange: (value) => {
-      console.log("New setting value:", value);
-    }
+  Hooks.once("setup", () => {
+    const exoticTypes = new Set(["exoticLight", "exoticMedium", "exoticHeavy"]);
+    const EquipmentData = CONFIG.Item.dataModels.equipment;
+    const getSheetData = EquipmentData.prototype.getSheetData;
+    EquipmentData.prototype.getSheetData = async function(context) {
+      await getSheetData.call(this, context);
+      for ( const option of context.equipmentTypeOptions ) {
+        if ( exoticTypes.has(option.value) ) option.group = "Exotic Armor";
+      }
+    };
   });
-});
-
-// just wrap whatever script you're running in an
-if(game.settings.get('your-module','your-setting') === true){do the script}
-*/
-

@@ -2,6 +2,7 @@ export default function valdasCustomization(){
   valdasRules();
   valdasWeaponProperties();
   valdasExoticWeapons();
+  valdasExoticArmors();
   valdasSpellcasting();
   valdasClassFeature();
 
@@ -317,4 +318,16 @@ function valdasClassFeature(){
   // Alchemist feature Types
   CONFIG.DND5E.featureTypes.class.subtypes.bombFormulae = "Bomb Formula";
   CONFIG.DND5E.featureTypes.class.subtypes.discoveries = "Discoveries";
+}
+
+function valdasExoticArmors() {
+    
+  CONFIG.DND5E.armorTypes.exoticLight = "Exotic Light Armor";
+  CONFIG.DND5E.armorTypes.exoticMedium = "Exotic Medium Armor";
+  CONFIG.DND5E.armorTypes.exoticHeavy = "Exotic Heavy Armor";
+
+  CONFIG.DND5E.armorProficiencies.exoticLight = "Exotic Light Armor";
+
+
+  CONFIG.DND5E.armorIds.brigandine = "Compendium.sigs-dnd-items.items.Item.U5rzHQJ2wanXV66L";
 }
