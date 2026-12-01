@@ -26,7 +26,6 @@ Hooks.once("init", () => {
 
 });
 
-
   Hooks.once("setup", () => {
     const exoticTypes = new Set(["exoticLight", "exoticMedium", "exoticHeavy"]);
     const EquipmentData = CONFIG.Item.dataModels.equipment;
@@ -37,4 +36,11 @@ Hooks.once("init", () => {
         if ( exoticTypes.has(option.value) ) option.group = "Exotic Armor";
       }
     };
+  });
+
+  Hooks.on("tidy5e-sheet.prepareSheetContext", (document, app, context) => {
+    const exoticTypes = new Set(["exoticLight", "exoticMedium", "exoticHeavy"]);
+    for ( const option of context.equipmentTypes ?? [] ) {
+      if ( exoticTypes.has(option.value) ) option.group = "Exotic Armor";
+    }
   });

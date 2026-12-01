@@ -198,7 +198,7 @@ function valdasExoticWeapons() {
   CONFIG.DND5E.weaponTypes.exoticRanged = "Exotic Ranged";
   CONFIG.DND5E.weaponProficiencies.exoticRanged = "Exotic Ranged";
   CONFIG.DND5E.weaponProficienciesMap.exoticRanged = "exoticRanged";
-  CONFIG.DND5E.weaponTypeMap.exoticMelee = "ranged";
+  CONFIG.DND5E.weaponTypeMap.exoticRanged = "ranged";
 
   CONFIG.DND5E.weaponIds.bomb = "Compendium.sigs-dnd-items.items.Item.IblKCTCsm2kShltx";
 
@@ -206,7 +206,7 @@ function valdasExoticWeapons() {
   // New Weapon Base types from Valda's
   // ---------------------------------------
   
-  /* IDK I dont know if this is worth the massive effort
+  /* IDK I dont know if this is worth the massive effort //Sig its probably worth that effort for future you
   CONFIG.DND5E.weaponIds.cestus = "Compendium.sigs-dnd-items.items.Item.MzmywET0XAF3LN1G";
   CONFIG.DND5E.weaponIds.clawgauntlet = "Compendium.sigs-dnd-items.items.Item.AcULqYWcwceWOmUI";
   CONFIG.DND5E.weaponIds.hookhand = "Compendium.sigs-dnd-items.items.Item.uzdVyHB4ahEbuCLm";
@@ -327,7 +327,12 @@ function valdasExoticArmors() {
   CONFIG.DND5E.armorTypes.exoticHeavy = "Exotic Heavy Armor";
 
   CONFIG.DND5E.armorProficiencies.exoticLight = "Exotic Light Armor";
-
+  CONFIG.DND5E.armorProficiencies.exoticMedium = "Exotic Medium Armor";
+  CONFIG.DND5E.armorProficiencies.exoticHeavy = "Exotic Heavy Armor";
 
   CONFIG.DND5E.armorIds.brigandine = "Compendium.sigs-dnd-items.items.Item.U5rzHQJ2wanXV66L";
+  CONFIG.DND5E.armorIds.bandedPlate = "Compendium.sigs-dnd-items.items.Item.EivNKhWcxpQYXlO7";
+  CONFIG.DND5E.armorIds.heroPlate = "Compendium.sigs-dnd-items.items.Item.ZmOqwBqbwyGFElc1";
+  CONFIG.DND5E.armorIds.lamellar = "Compendium.sigs-dnd-items.items.Item.6lCmGHrDcPD50I4y";
+  CONFIG.DND5E.armorIds.mountainPlate = "Compendium.sigs-dnd-items.items.Item.JnHwD6Kukp6SoD9C";
 }

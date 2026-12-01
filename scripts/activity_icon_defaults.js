@@ -16,8 +16,8 @@ export default function activityIcons(){
 
   // Apply icons to activityTypes
    for (const [key, img] of Object.entries(activityIcons)) {
-    const activity = CONFIG.DND5E.activityTypes[key];
-    activity.documentClass.metadata.img = img
+    const activityClass = CONFIG.DND5E.activityTypes[key].documentClass;
+    activityClass.metadata = Object.freeze({ ...activityClass.metadata, img });
   }
 
 };
