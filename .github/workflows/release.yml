@@ -85,7 +85,7 @@ jobs:
           cp -r packs package/${{ env.MODULE_ID}}/
           cp -r lang package/${{env.MODULE_ID}}/
           cp -r images package/${{env.MODULE_ID}}/
-          cp -r bg3 icons package/${{env.MODULE_ID}}/
+          cp -r 'bg3 icons' package/${{env.MODULE_ID}}/
 
           cd package
           zip -r "../${{ env.ZIP_NAME }}" "${{ env.MODULE_ID }}"
