@@ -82,7 +82,6 @@ jobs:
 
           cp module.json package/${{ env.MODULE_ID }}/
           cp -r scripts package/${{ env.MODULE_ID }}/
-          cp -r styles package/${{ env.MODULE_ID }}/
           cp -r packs package/${{ env.MODULE_ID}}/
           cp -r lang package/${{env.MODULE_ID}}/
           cp -r images package/${{env.MODULE_ID}}/
