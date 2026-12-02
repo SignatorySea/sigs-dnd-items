@@ -26,6 +26,7 @@ Hooks.once("init", () => {
 
 });
 
+// Thank you Tyler for your help on this, couldnt survive without you
   Hooks.once("setup", () => {
     const exoticTypes = new Set(["exoticLight", "exoticMedium", "exoticHeavy"]);
     const EquipmentData = CONFIG.Item.dataModels.equipment;
